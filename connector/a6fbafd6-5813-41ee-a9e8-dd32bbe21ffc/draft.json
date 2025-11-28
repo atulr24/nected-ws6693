@@ -1,0 +1,16 @@
+{
+ "entityType": "connector",
+ "category": "mongodb",
+ "data": {
+  "createdAt": "2025-11-28T12:35:04.529Z",
+  "updatedAt": "2025-11-28T12:35:40.915972Z",
+  "isDeleted": false,
+  "entityId": "a6fbafd6-5813-41ee-a9e8-dd32bbe21ffc",
+  "name": "mongo",
+  "isDemo": false,
+  "category": "database",
+  "isSource": true,
+  "isAction": true,
+  "isTrigger": true
+ }
+}

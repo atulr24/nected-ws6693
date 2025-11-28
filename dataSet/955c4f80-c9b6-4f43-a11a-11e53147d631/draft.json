@@ -1,0 +1,99 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "data": {
+  "createdAt": "2025-11-28T12:35:54.76Z",
+  "updatedAt": "2025-11-28T12:36:29.443599Z",
+  "isDeleted": false,
+  "publishedAt": "2025-11-28T12:36:29.42Z",
+  "testedAt": "2025-11-28T12:36:24.015Z",
+  "entityId": "955c4f80-c9b6-4f43-a11a-11e53147d631",
+  "name": "mongo",
+  "commitId": "commit-049fd0aa-5c24-4805-a5f3-7e85c45347a4",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": true,
+  "commitInfo": {
+   "title": "Forked from 0.10",
+   "description": "v2",
+   "timeStamp": "2025-11-28T12:36:29.417Z"
+  },
+  "fields": {
+   "Bool": {
+ "ColumnName": "Bool",
+ "DataType": "boolean",
+ "Order": 8,
+ "ExecutedValue": false
+},
+   "Integer": {
+ "ColumnName": "Integer",
+ "DataType": "string",
+ "Order": 1,
+ "ExecutedValue": "100"
+},
+   "_id": {
+ "ColumnName": "_id",
+ "DataType": "objectid",
+ "Order": 2,
+ "ExecutedValue": "5a9427648b0beebeb69579e7"
+},
+   "date": {
+ "ColumnName": "date",
+ "DataType": "dateTime",
+ "Order": 7,
+ "ExecutedValue": "2002-08-18T04:56:07Z"
+},
+   "email": {
+ "ColumnName": "email",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": "mercedes_tyler@fakegmail.com"
+},
+   "movie_id": {
+ "ColumnName": "movie_id",
+ "DataType": "objectid",
+ "Order": 5,
+ "ExecutedValue": "573a1390f29313caabcd4323"
+},
+   "name": {
+ "ColumnName": "name",
+ "DataType": "string",
+ "Order": 3,
+ "ExecutedValue": "email@email.com"
+},
+   "text": {
+ "ColumnName": "text",
+ "DataType": "json",
+ "Order": 6,
+ "ExecutedValue": {
+  "$cond": {
+ "else": "NegativeReview",
+ "if": {
+ "$eq": [
+ "$Bool",
+ true
+]
+},
+ "then": "PositiveReview"
+}
+ }
+}
+  },
+  "description": "",
+  "query": "db.comments.find({})",
+  "params": {
+   
+  },
+  "version": "0.20",
+  "connectorId": "a6fbafd6-5813-41ee-a9e8-dd32bbe21ffc",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ }
+}

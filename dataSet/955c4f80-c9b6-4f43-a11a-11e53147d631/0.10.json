@@ -1,0 +1,115 @@
+{
+ "entityType": "dataSet",
+ "category": "dataSet",
+ "live": true,
+ "data": {
+  "createdAt": "2025-11-28T12:35:54.76Z",
+  "updatedAt": "2025-11-28T12:36:05.108Z",
+  "isDeleted": false,
+  "publishedAt": "2025-11-28T12:36:05.089Z",
+  "testedAt": "2025-11-28T12:36:00.566Z",
+  "entityId": "955c4f80-c9b6-4f43-a11a-11e53147d631",
+  "name": "mongo",
+  "commitId": "commit-079309b0-9b59-42ee-ad18-300c268286b7",
+  "status": "published",
+  "lastVersion": "draft",
+  "isLive": false,
+  "commitInfo": {
+   "title": "Created at 2025-11-28 12:35:54",
+   "description": "v1",
+   "timeStamp": "2025-11-28T12:36:05.084Z"
+  },
+  "fields": {
+   "Bool": {
+ "ColumnName": "Bool",
+ "DataType": "boolean",
+ "Order": 3,
+ "ExecutedValue": false
+},
+   "Integer": {
+ "ColumnName": "Integer",
+ "DataType": "string",
+ "Order": 4,
+ "ExecutedValue": "100"
+},
+   "_id": {
+ "ColumnName": "_id",
+ "DataType": "objectid",
+ "Order": 5,
+ "ExecutedValue": "5a9427648b0beebeb69579e7"
+},
+   "date": {
+ "ColumnName": "date",
+ "DataType": "dateTime",
+ "Order": 2,
+ "ExecutedValue": "2002-08-18T04:56:07Z"
+},
+   "email": {
+ "ColumnName": "email",
+ "DataType": "string",
+ "Order": 7,
+ "ExecutedValue": "mercedes_tyler@fakegmail.com"
+},
+   "movie_id": {
+ "ColumnName": "movie_id",
+ "DataType": "objectid",
+ "Order": 8,
+ "ExecutedValue": "573a1390f29313caabcd4323"
+},
+   "name": {
+ "ColumnName": "name",
+ "DataType": "string",
+ "Order": 6,
+ "ExecutedValue": "email@email.com"
+},
+   "text": {
+ "ColumnName": "text",
+ "DataType": "json",
+ "Order": 1,
+ "ExecutedValue": {
+  "$cond": {
+ "else": "NegativeReview",
+ "if": {
+ "$eq": [
+ "$Bool",
+ true
+]
+},
+ "then": "PositiveReview"
+}
+ }
+}
+  },
+  "description": "",
+  "query": "db.comments.find({})",
+  "params": {
+   
+  },
+  "version": "0.10",
+  "connectorId": "a6fbafd6-5813-41ee-a9e8-dd32bbe21ffc",
+  "isDemo": false,
+  "settings": {
+   "durationUnit": "m",
+   "rowLimit": 1000,
+   "durationValue": 5,
+   "cacheEnabled": true,
+   "timezone": "Asia/Calcutta",
+   "dateFormat": "in"
+  }
+ },
+ "dependencies": [
+  {
+   "entityCommitId": "commit-079309b0-9b59-42ee-ad18-300c268286b7",
+   "entityType": "dataSet",
+   "entityId": "955c4f80-c9b6-4f43-a11a-11e53147d631",
+   "entityVersion": "0.10",
+   "entityNodeId": "connector",
+   "dependencyType": "connector",
+   "dependencyId": "a6fbafd6-5813-41ee-a9e8-dd32bbe21ffc",
+   "dependencyVersion": "live",
+   "isDeleted": false,
+   "createdAt": "2025-11-28T12:35:54.769857Z",
+   "updatedAt": "2025-11-28T12:36:05.101065Z"
+  }
+ ]
+}
